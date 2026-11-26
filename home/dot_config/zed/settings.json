@@ -51,7 +51,8 @@
     "**/.classpath",
     "**/.settings",
     // Additions
-    "**/__pycache__"
+    "**/__pycache__",
+    "**/.ruff_cache"
   ],
   "vim_mode": true,
   "lsp": {
