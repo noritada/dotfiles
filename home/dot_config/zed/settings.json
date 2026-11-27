@@ -52,7 +52,10 @@
     "**/.settings",
     // Additions
     "**/__pycache__",
-    "**/.ruff_cache"
+    "**/.aws-sam",
+    "**/.pytest_cache",
+    "**/.ruff_cache",
+    "**/.uv-cache"
   ],
   "vim_mode": true,
   "lsp": {
