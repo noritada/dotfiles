@@ -112,6 +112,9 @@ if !(type "uv" > /dev/null 2>&1); then
     curl -LsSf https://astral.sh/uv/install.sh | sh
 fi
 
+# install ty (see https://docs.astral.sh/ty/installation/#installation-methods)
+curl -LsSf https://astral.sh/ty/install.sh | sh
+
 while read -r tool; do
   [ -n "$tool" ] && ${HOME}/.cargo/bin/uv tool install "$tool"
 done < python-tools
